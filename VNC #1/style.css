@@ -1,0 +1,11 @@
+h1{
+text-align: center;
+}
+
+img{
+size: 40 px;
+display: block;
+margin-right: auto;
+margin-left: auto;
+justify-content: center;
+}
